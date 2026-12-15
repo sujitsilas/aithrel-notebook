@@ -1,5 +1,5 @@
 #!/bin/sh
-# Install an invite-only release without overwriting an existing notebook app.
+# Install a public release without overwriting an existing notebook app.
 set -eu
 umask 077
 repo=sujitsilas/aithrel-notebook
@@ -23,8 +23,8 @@ trap 'exit 1' HUP INT TERM
 if [ "$#" -eq 1 ]; then
     cp "$1" "$work/$archive"
 elif [ "$#" -eq 0 ]; then
-    command -v gh >/dev/null || fail 'Install the GitHub CLI or pass the downloaded ZIP path to this script.'
-    gh release download "$tag" --repo "$repo" --pattern "$archive" --dir "$work"
+    curl --fail --show-error --location --proto '=https' --output "$work/$archive" \
+        "https://github.com/$repo/releases/download/$tag/$archive"
 else
     fail 'Usage: ./install.sh [path-to-release.zip]'
 fi

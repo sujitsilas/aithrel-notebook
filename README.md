@@ -2,7 +2,7 @@
 
 Write a daily note on the left. See your calendar, tasks and key takeaways on the right.
 
-**[Download the private Mac beta](https://github.com/sujitsilas/aithrel-notebook/releases/tag/v0.1.1-beta.1)** · Apple Silicon · macOS 14 or later
+**[Download the Mac beta](https://github.com/sujitsilas/aithrel-notebook/releases/tag/v0.1.1-beta.1)** · Apple Silicon · macOS 14 or later
 
 ![Aithrel in Midnight mode. A lake survey uses three colored tags for an idea, meeting notes and a checklist. The sidebar shows the calendar and separate takeaways.](notebook.png)
 
@@ -13,10 +13,10 @@ Download **Aithrel-Notebook-0.1.1-arm64.zip** under **Assets**. Unzip it, drag *
 <details>
 <summary>Prefer Terminal?</summary>
 
-Accept the invitation and sign in with the [GitHub CLI](https://cli.github.com/) using `gh auth login`. Then run
+Run these commands in a new directory. No GitHub account is required.
 
 ```sh
-gh repo clone sujitsilas/aithrel-notebook
+git clone https://github.com/sujitsilas/aithrel-notebook.git
 cd aithrel-notebook
 ./install.sh && open "$HOME/Applications/Aithrel Notebook.app"
 ```
@@ -82,10 +82,10 @@ Great blue heron
 <details>
 <summary>Privacy, updates and feedback</summary>
 
-Use sample notes for this private beta. Notes are stored locally in an unencrypted database in `~/Library/Application Support/Aithrel/personal`. Quit the app and back up that folder before updating. Removing the app leaves the notes in place.
+Use sample notes for this beta. Notes are stored locally in an unencrypted database in `~/Library/Application Support/Aithrel/personal`. Quit the app and back up that folder before updating. Removing the app leaves the notes in place.
 
 The first lake survey exercise works offline. Paper lookups contact external services. Connecting OpenRouter can automatically send saved signature blocks and linked cached abstracts to external providers and use paid credits. Calendar access is optional. Widen the sidebar to see the agenda and open tasks.
 
-[Report a problem](https://github.com/sujitsilas/aithrel-notebook/issues/new) with your macOS version and steps to reproduce it. Other testers can see issues. Leave out private notes, calendar details and credentials.
+[Report a problem](https://github.com/sujitsilas/aithrel-notebook/issues/new) with your macOS version and steps to reproduce it. Issues are public. Leave out private notes, calendar details and credentials.
 
 </details>
