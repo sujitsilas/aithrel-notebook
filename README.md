@@ -50,22 +50,41 @@ Maya will bring the binoculars.
 
 Start a line with a tag or click the **tag icon** to insert one. Inside a checklist, type a dash on a new line to add a box.
 
-| Try this | What happens |
-| --- | --- |
-| `[question]` Why do birds gather near reeds? | Choose a model in the sidebar to ask for an answer. |
-| `[paper]` followed by a DOI or PubMed link | Aithrel looks up the public abstract for a short reading. |
-| `[signature]` Great blue heron | A connected OpenRouter model creates a profile of defining traits. |
-
 **Find** the word “reeds” with ⌘K. **Highlight** “18 birds” with ⌘H. **Drop a photo** into the note and click it to resize.
 
 **Transcribe a meeting** on macOS 26 or later with everyone’s agreement. Tap **Fn** to start a new meeting block and again to stop. Only the transcript is saved.
+
+## Try the research tags
+
+Paste any block below on a new line. The paper needs internet access. If OpenRouter is connected, saving a signature automatically sends that block for processing and may use credits.
+
+```text
+[question]
+Why do birds gather near reeds?
+
+[paper]
+https://pubmed.ncbi.nlm.nih.gov/30059562/
+
+[signature]
+Great blue heron
+```
+
+| Tag | What to look for |
+| --- | --- |
+| `[question]` | Choose an available model in the toolbar, then click **Ask** in the sidebar. |
+| `[paper]` | Find the key result under **Main evidence** and click **Read abstract** to check it against the [warbler study](https://pubmed.ncbi.nlm.nih.gov/30059562/). |
+| `[signature]` | Connect OpenRouter to get a profile. Click **View all 12 dimensions** to explore traits like structure and behavior. |
+
+![Aithrel showing a question about reeds, a PubMed link and a great blue heron signature alongside an answer, a trait profile and a paper overview.](research-tags.png)
+
+*The screenshot uses prepared sample results, including a [great blue heron](https://www.allaboutbirds.org/guide/great_blue_heron/id) profile. Model responses will vary.*
 
 <details>
 <summary>Privacy, updates and feedback</summary>
 
 Use sample notes for this private beta. Notes are stored locally in an unencrypted database in `~/Library/Application Support/Aithrel/personal`. Quit the app and back up that folder before updating. Removing the app leaves the notes in place.
 
-The sample works offline. Paper lookups contact external services. Connecting OpenRouter can automatically send saved signature blocks and linked cached abstracts to external providers and use paid credits. Calendar access is optional. Widen the sidebar to see the agenda and open tasks.
+The first lake survey exercise works offline. Paper lookups contact external services. Connecting OpenRouter can automatically send saved signature blocks and linked cached abstracts to external providers and use paid credits. Calendar access is optional. Widen the sidebar to see the agenda and open tasks.
 
 [Report a problem](https://github.com/sujitsilas/aithrel-notebook/issues/new) with your macOS version and steps to reproduce it. Other testers can see issues. Leave out private notes, calendar details and credentials.
 
