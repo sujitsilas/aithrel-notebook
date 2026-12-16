@@ -2,13 +2,13 @@
 
 Write a daily note on the left. See your calendar, tasks and key takeaways on the right.
 
-**[Download the Mac beta](https://github.com/sujitsilas/aithrel-notebook/releases/tag/v0.1.1-beta.1)** · Apple Silicon · macOS 14 or later
+**[Download the Mac beta](https://github.com/sujitsilas/aithrel-notebook/releases/tag/v0.1.2-beta.1)** · Apple Silicon · macOS 14 or later
 
 ![Aithrel in Midnight mode. A lake survey uses three colored tags for an idea, meeting notes and a checklist. The sidebar shows the calendar and separate takeaways.](notebook.png)
 
 ## Get started
 
-Download **Aithrel-Notebook-0.1.1-arm64.zip** under **Assets**. Unzip it, drag **Aithrel Notebook** to Applications and open it. This beta is ad hoc signed and not Apple-notarized. If macOS blocks it, keep your security settings enabled and [report the message](https://github.com/sujitsilas/aithrel-notebook/issues/new).
+Download **Aithrel-Notebook-0.1.2-arm64.zip** under **Assets**. Unzip it, drag **Aithrel Notebook** to Applications and open it. This beta is ad hoc signed and not Apple-notarized. If macOS blocks it, keep your security settings enabled and [report the message](https://github.com/sujitsilas/aithrel-notebook/issues/new).
 
 <details>
 <summary>Prefer Terminal?</summary>
@@ -24,6 +24,14 @@ cd aithrel-notebook
 The installer verifies the download and stops if the app already exists.
 
 </details>
+
+## Choose a model
+
+Open **Settings → Intelligence**. The model menu groups 18 cloud models by estimated reasoning capability, from **Fast** through **Balanced**, **Advanced**, **Deep Reasoning** and **Frontier**. These are suggested tiers, not benchmark results. Within each tier the lower estimated costs come first, assuming five input tokens per output token. Prices show USD per million input and output tokens and refresh on connection.
+
+Without internet, you can still write, search, browse tags and use saved readings. Aithrel uses the available Apple model or local highlights. The previous online selection returns when connectivity comes back.
+
+On macOS 26 or later, **Transcription** defaults to Apple on this Mac. With everyone's permission, press **Fn** to start meeting notes and again to stop. Choosing **Whisper** for a connected session sends microphone clips to OpenRouter and its provider and uses credits. If the connection drops, Whisper stops and pending audio is lost. Completed text stays in your note.
 
 ## Try a note in one minute
 
@@ -82,7 +90,7 @@ Great blue heron
 <details>
 <summary>Privacy, updates and feedback</summary>
 
-Use sample notes for this beta. Notes are stored locally in an unencrypted database in `~/Library/Application Support/Aithrel/personal`. Quit the app and back up that folder before updating. Removing the app leaves the notes in place.
+Use sample notes for this beta. Notes are stored locally in an unencrypted database in `~/Library/Application Support/Aithrel/personal`. Quit the app and back up that folder before updating. To update, keep a copy of the old app and install the new download in its place. Removing the app leaves the notes in place.
 
 The first lake survey exercise works offline. Paper lookups contact external services. Connecting OpenRouter can automatically send saved signature blocks and linked cached abstracts to external providers and use paid credits. Calendar access is optional. Widen the sidebar to see the agenda and open tasks.
 
