@@ -2,13 +2,13 @@
 
 Write a daily note on the left. See your calendar, tasks and key takeaways on the right.
 
-**[Download the Mac beta](https://github.com/sujitsilas/aithrel-notebook/releases/tag/v0.1.2-beta.1)** · Apple Silicon · macOS 14 or later
+**[Download the Mac beta](https://github.com/sujitsilas/aithrel-notebook/releases/tag/v0.1.3-beta.1)** · Apple Silicon · macOS 14 or later
 
 ![Aithrel in Midnight mode. A lake survey uses three colored tags for an idea, meeting notes and a checklist. The sidebar shows the calendar and separate takeaways.](notebook.png)
 
 ## Get started
 
-Download **Aithrel-Notebook-0.1.2-arm64.zip** under **Assets**. Unzip it, drag **Aithrel Notebook** to Applications and open it. This beta is ad hoc signed and not Apple-notarized. If macOS blocks it, keep your security settings enabled and [report the message](https://github.com/sujitsilas/aithrel-notebook/issues/new).
+Download **Aithrel-Notebook-0.1.3-arm64.zip** under **Assets**. Unzip it, drag **Aithrel Notebook** to Applications and open it. This beta is ad hoc signed and not Apple-notarized. If macOS blocks it, keep your security settings enabled and [report the message](https://github.com/sujitsilas/aithrel-notebook/issues/new).
 
 <details>
 <summary>Prefer Terminal?</summary>
@@ -25,13 +25,19 @@ The installer verifies the download and stops if the app already exists.
 
 </details>
 
+## Find and share
+
+Press **⌘F** to search across days. Choose a match to jump to the passage. Insert a block from **Tags** and keep the content between the triple quotes. The colored bar shows its boundaries. Click the arrow on a long meeting to fold or expand it.
+
+Drop a GIF into the note and choose **Copy GIF** to share it. **Copy as Video for WhatsApp** also appears if FFmpeg is installed at `/opt/homebrew/bin/ffmpeg`. Optional local face swaps require a separate FaceFusion installation and model downloads. Use only materials you have permission to edit and consenting adults.
+
 ## Choose a model
 
 Open **Settings → Intelligence**. The model menu groups 18 cloud models by estimated reasoning capability, from **Fast** through **Balanced**, **Advanced**, **Deep Reasoning** and **Frontier**. These are suggested tiers, not benchmark results. Within each tier the lower estimated costs come first, assuming five input tokens per output token. Prices show USD per million input and output tokens and refresh on connection.
 
 Without internet, you can still write, search, browse tags and use saved readings. Aithrel uses the available Apple model or local highlights. The previous online selection returns when connectivity comes back.
 
-On macOS 26 or later, **Transcription** defaults to Apple on this Mac. With everyone's permission, press **Fn** to start meeting notes and again to stop. Choosing **Whisper** for a connected session sends microphone clips to OpenRouter and its provider and uses credits. If the connection drops, Whisper stops and pending audio is lost. Completed text stays in your note.
+On macOS 26 or later, **Transcription** defaults to Apple on this Mac. With everyone's permission, press **Fn** to start meeting notes and again to stop. Choosing **Microsoft MAI-Transcribe 2.5** for a connected session sends microphone clips to OpenRouter and its provider and uses credits. If the connection drops, cloud transcription stops and pending audio is lost. Completed text stays in your note.
 
 ## Try a note in one minute
 
@@ -64,7 +70,7 @@ Start a line with a tag or click the **tag icon** to insert one. Inside a checkl
 
 ## Try the research tags
 
-Paste any block below on a new line. The paper needs internet access. If OpenRouter is connected, saving a signature automatically sends that block for processing and may use credits.
+Paste any block below on a new line. The paper needs internet access. If OpenRouter is connected, saving a signature automatically sends that block for processing and may use credits. An unfinished triple-quoted signature waits for its closing quotes.
 
 ```text
 [question]
