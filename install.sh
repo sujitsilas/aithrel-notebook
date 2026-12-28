@@ -3,9 +3,9 @@
 set -eu
 umask 077
 repo=sujitsilas/aithrel-notebook
-tag=v0.1.3-beta.1
-archive=Aithrel-Notebook-0.1.3-arm64.zip
-expected=b82720cdd66a202258e1e64e2b46a688e714ebb39224abb468815e0ad7eac986
+tag=v0.1.4-beta.1
+archive=Aithrel-Notebook-0.1.4-arm64.zip
+expected=31f9f8ac4868a76bdb92802c0612a630e07e013effc152daa2268b6429867267
 fail() { printf '%s\n' "$1" >&2; exit 1; }
 
 [ "$(uname -s)" = Darwin ] && [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" = 1 ] ||
